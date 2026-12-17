@@ -1,0 +1,172 @@
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: linear-gradient(to bottom, #050505, #071426);
+    color: white;
+    text-align: center;
+    margin: 0;
+      /* مارجين لو لوحدها معناها ولومعاها اوتو توزع المسافه في النص ولو اتكتب قبل اوتو قيمه من فوق و تحت  */
+      
+    font-size: 18px;
+}
+
+/* شريط التنقل */
+
+nav {
+    background-color: #080d18;
+    padding: 15px; 
+    /* تخلي الكلمه الي جوه الناف وعيده عن الاطار ب 15 بكسل  */
+    box-shadow: 0 0 15px #008cff;
+}
+
+nav h2 {
+    color: #00aaff;
+    text-shadow: 0 0 10px #008cff;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+}
+
+li {
+    margin: 10px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: #00c8ff;
+    text-shadow: 0 0 10px #00aaff;
+}
+
+/* الواجهة الرئيسية */
+
+header {
+    padding: 80px 20px;
+    background-color: #08182b;
+    box-shadow: 0 0 20px #008cff;
+}
+
+header h1 {
+    color: #00c8ff;
+    font-size: 45px;
+    text-shadow: 0 0 15px #008cff;
+}
+
+header h3 {
+    color: #8bdfff;
+}
+
+header p {
+    line-height: 1.8;
+}
+
+.main-link {
+    display: inline-block;
+    background-color: #008cff;
+    padding: 12px 25px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* الأقسام الرئيسية */
+
+.section {
+    margin: 35px 20px;
+    padding: 30px;
+    background-color: #0b1727;
+    border: 1px solid #008cff;
+    border-radius: 15px;
+    box-shadow: 0 0 12px #003d70;
+}
+
+.section h2 {
+    color: #00c8ff;
+    text-shadow: 0 0 8px #008cff;
+}
+
+.section p {
+    line-height: 1.9;
+}
+
+/* الكروت */
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    width: 25%;
+    min-height: 145px;
+    margin: 12px;
+    padding: 15px;
+    background-color: #101f32;
+    border: 1px solid #008cff;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.card h3 {
+    color: #00c8ff;
+}
+
+.card p {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.card:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 15px #00aaff;
+}
+
+/* الرسالة النهائية */
+
+.final-message {
+    color: #00c8ff;
+    text-shadow: 0 0 12px #008cff;
+    margin-top: 25px;
+}
+
+/* الفوتر */
+
+footer {
+    background-color: #050b14;
+    padding: 25px;
+    box-shadow: 0 0 15px #008cff;
+}
+
+footer h3 {
+    color: #00c8ff;
+}
+
+.names {
+    display: flex;
+    justify-content: center;
+    margin: 0 15px;
+    padding: 0 10px;
+}
+
+.names p {
+    color: white;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.prayer {
+    color: #00c8ff;
+    margin-top: 20px;
+}
+
+.copyright {
+    color: #888888;
+    font-size: 14px;
+}

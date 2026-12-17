@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مدرستي والتقنية - My School & Tech | ياسين - Yaseen</title>
+    <style>
+        /* خلفية الصفحة لونها بنفسجي متدرج بالكامل */
+        body {
+            background: linear-gradient(135deg, #4a0e4e, #6a0dad);
+            color: #ffffff;
+            font-family: 'Tahoma', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+
+        /* الحاوية الرئيسية في المنتصف تماماً */
+        .container {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px 40px;
+            border-radius: 16px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            /* توسيط كل العناصر داخل الحاوية */
+            max-width: 650px;
+            width: 90%;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+        }
+
+        /* تنسيق صورة المدرسة والتكنولوجيا */
+        .school-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        h1 {
+            margin-bottom: 8px;
+            font-size: 26px;
+        }
+
+        .subtitle-en {
+            font-size: 16px;
+            color: #00ffcc;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        p {
+            font-size: 14px;
+            margin-bottom: 15px;
+            color: #e0d4f7;
+        }
+
+        /* صندوق التعبير المدرسي مع توسيط الكلام بالكامل */
+        .school-expression {
+            background-color: rgba(30, 30, 30, 0.6);
+            color: #ffffff;
+            padding: 15px 20px;
+            border-radius: 8px;
+            text-align: center;
+            /* جعل الكلام في المنتصف تماماً */
+            line-height: 1.8;
+            font-size: 13px;
+            border: 1px solid #444;
+            margin-bottom: 15px;
+        }
+
+        .ar-section {
+            margin-bottom: 10px;
+        }
+
+        .school-expression .en-text {
+            margin-top: 10px;
+            color: #00ffcc;
+            border-top: 1px dashed rgba(255, 255, 255, 0.2);
+            padding-top: 10px;
+            text-align: center;
+            /* توسيط النص الإنجليزي أيضاً في المنتصف */
+        }
+
+        /* تنسيق الأزرار التفاعلية */
+        .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            background-color: #9b59b6;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 15px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn:hover {
+            background-color: #8e44ad;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid #ffffff;
+        }
+
+        .btn-secondary:hover {
+            background-color: #ffffff;
+            color: #6a0dad;
+        }
+
+        /* تنسيق توقيع المطور (ياسين) */
+        .signature {
+            margin-top: 10px;
+            font-size: 13px;
+            color: #f3e9ff;
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            padding-top: 12px;
+            letter-spacing: 1px;
+        }
+
+        .signature span {
+            color: #00ffcc;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <!-- صورة تعبر عن المدرسة والتعلم الذكي وتكنولوجيا التعليم -->
+        <img src="1.avif" alt="المدرسة والتكنولوجيا" class="school-image">
+
+        <h1>مرحباً بكم في موقعي 🏫✨</h1>
+        <div class="subtitle-en">Welcome to My Website & School Expression!</div>
+        <p>صفحة تفاعلية تعبر عن حبي لمدرستي والتعلم الذكي بالعربية والإنجليزية.</p>
+
+        <!-- صندوق التعبير المدرسي (النصوص في المنتصف) -->
+        <div class="school-expression">
+            <div class="ar-section">
+                <strong>[ بالعربية ]</strong><br>
+                المدرسة ليست مجرد مبنى ندرس فيه، بل هي بيتنا الثاني الذي نستقي منه العلم والأخلاق. ومع دخول التكنولوجيا
+                والتعلم الحديث، أصبحنا نكتشف عوالم جديدة من المعرفة التي تبني مستقبلنا المشرق.
+            </div>
+
+            <div class="en-text">
+                <strong>[ In English ]</strong><br>
+                School is not just a building, but our second home where we gain knowledge. With modern technology and
+                smart learning, we discover new worlds of education that build our bright future.
+            </div>
+        </div>
+
+        <!-- الأزرار التفاعلية -->
+        <div class="btn-group">
+            <button class="btn" onclick="alert('Welcome! أهلاً بك في موقعي للتقنية والتعليم 🎉📚')">رسالة
+                الترحيب</button>
+            <button class="btn btn-secondary" onclick="location.reload()">تحديث الصفحة / Refresh</button>
+
+        </div>
+
+        <!-- التوقيع -->
+        <div class="signature">
+            تصميم وتطوير / Designed by: <span>ياسين (Yaseen)</span> ✨
+        </div>
+        <div class="signature">
+            مدرسة تصفا الاعدادية المشتركة
+        </div>
+        <div class="signature">
+            بشمنهدس مصطفي خطاب
+        </div>
+    </div>
+
+</body>
+
+</html>

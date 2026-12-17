@@ -1,0 +1,29 @@
+body {
+    text-align: center;
+    font-family: cursive;
+}
+
+h1 {
+    background-color: pink;
+    box-shadow: 10px 5px 10px black;
+    border-radius: 40px;
+    padding-Left: 10px;
+    transition: all 1s;
+}
+
+h1:hover {
+    text-shadow: 2px 2px 1px black;
+}
+
+img {
+    margin-top: 30px;
+    width: 350px;
+    border: 5px pink double;
+    border-radius: 20px;
+    transition: all 1s;
+}
+
+img:hover {
+    box-shadow: 10px 5px 5px black;
+    border-radius: 50px;
+}

@@ -1,0 +1,47 @@
+body {
+    padding-left: 20px;
+    text-align: center;
+    font-size: 30px;
+    font-family: cursive;
+}
+
+h1 {
+    background-color: Blue;
+    box-shadow: 10px 5px 10px;
+    border-radius: 40px;
+    transition: all 1s;
+    background-color: red;
+}
+
+img {
+    margin-top: 60px;
+    width: 350px;
+    border: 10px green double;
+    border-radius: 20px;
+    transition: all 2s;
+}
+
+h1:hover {
+    box-shadow: 2px 2px 1px blue;
+}
+
+
+img:hover {
+    box-shadow: 10px 5px 5px black;
+    border-radius: 50px;
+
+
+}
+
+hr {
+    border: none;
+
+    /* سمك الخط */
+    height: 3px;
+
+    /* لون الخط */
+    background-color: #333;
+
+    /* المسافات: 40px فوق وتحت، و 0 على اليمين والشمال */
+    margin: 40px 0;
+}
