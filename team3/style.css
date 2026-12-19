@@ -1,4 +1,3 @@
-
 html {
     scroll-behavior: smooth;
 }
@@ -8,8 +7,6 @@ body {
     color: white;
     text-align: center;
     margin: 0;
-      /* مارجين لو لوحدها معناها ولومعاها اوتو توزع المسافه في النص ولو اتكتب قبل اوتو قيمه من فوق و تحت  */
-      
     font-size: 18px;
 }
 
@@ -17,8 +14,7 @@ body {
 
 nav {
     background-color: #080d18;
-    padding: 15px; 
-    /* تخلي الكلمه الي جوه الناف وعيده عن الاطار ب 15 بكسل  */
+    padding: 15px;
     box-shadow: 0 0 15px #008cff;
 }
 
@@ -52,14 +48,21 @@ a:hover {
 /* الواجهة الرئيسية */
 
 header {
-    padding: 80px 20px;
-    background-color: #08182b;
+    padding: 130px 20px;
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 10, 25, 0.75)
+    ),
+    url("https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
     box-shadow: 0 0 20px #008cff;
 }
 
 header h1 {
     color: #00c8ff;
-    font-size: 45px;
+    font-size: 55px;
     text-shadow: 0 0 15px #008cff;
 }
 
@@ -99,6 +102,13 @@ header p {
     line-height: 1.9;
 }
 
+.section img {
+    border-radius: 12px;
+    box-shadow: 0 0 15px #008cff;
+    object-fit: cover;
+    max-width: 100%;
+}
+
 /* الكروت */
 
 .card {
@@ -121,6 +131,13 @@ header p {
 .card p {
     font-size: 16px;
     line-height: 1.7;
+}
+
+.card img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
 }
 
 .card:hover {
